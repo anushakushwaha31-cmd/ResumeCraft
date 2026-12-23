@@ -1,5 +1,7 @@
 # ResumeCraft — Frontend Resume Builder
 
+🚀 **Live Website:** [https://anushakushwaha31-cmd.github.io/ResumeCraft/](https://anushakushwaha31-cmd.github.io/ResumeCraft/)
+
 A responsive, frontend-only single-page application with path-based screens:
 - `/` — choose one of three templates
 - `/create` — fill in resume details
